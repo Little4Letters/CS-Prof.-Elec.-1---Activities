@@ -1,3 +1,7 @@
+// This component represents a single task item in the task list.
+// It allows users to toggle completion, edit the task text, and delete the task.
+// The component uses React Native's built-in components and styles to create a visually appealing and interactive UI.
+
 import React, { useState } from "react";
 import {
   StyleSheet,

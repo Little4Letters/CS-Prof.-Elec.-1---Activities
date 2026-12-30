@@ -1,3 +1,5 @@
+// Task Item from the Mid-Terms Activities: IMPLEMENTED
+
 import { TouchableOpacity, StyleSheet, Text, View } from "react-native";
 
 export default function TaskItem({ item, isFirst, onToggle, onDelete }) {
